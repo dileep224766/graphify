@@ -1,2 +1,2 @@
 # graphify
-the given data will be presented graphically 
+the given data will be presented graphically  
